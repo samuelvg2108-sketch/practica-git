@@ -1,0 +1,11 @@
+# Archivos con contraseñas o configuración privada
+*.env
+ 
+# Registros y archivos temporales
+*.log
+temp/
+ 
+# Configuración del editor y archivos de Windows
+.vscode/
+Thumbs.db
+desktop.ini
