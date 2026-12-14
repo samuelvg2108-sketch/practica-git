@@ -10,3 +10,5 @@ Página web personal creada en 1º DAW para practicar Git y GitHub.
 ## Autor
  
 **Nombre Apellido** - IES Oretania (Linares)
+
+Curso 2026/2027
